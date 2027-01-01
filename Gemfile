@@ -1,5 +1,5 @@
+# frozen_string_literal: true
+
 source 'https://rubygems.org'
 
-gem 'winrm'
-gem 'winrm-fs'
-gem 'stringio'
+gemspec

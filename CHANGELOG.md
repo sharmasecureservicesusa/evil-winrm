@@ -1,3 +1,77 @@
+### 4.1
+ - Enhanced compatibility with new bundler version
+ - Added Ruby 4.0 support
+ - Modernized Dockerfile
+ - Added readline-ext as a required dependency for remote path completion compatibility with Ruby 3.3 and newer
+ - Added quit command and Ctrl+D support for exiting the shell
+ - Fixed path traversal in download files (Thanks TristanInSec)
+ - Fixed fake connected prompt when the WinRM handshake failed
+ - Added keepalive to prevent Windows from disconnecting idle shells
+
+### 3.9
+ - Quick fix of a broken dependency for Ruby gem (syslog)
+
+### 3.8
+ - Added support for Kerberos ticket files (ccache and kirbi formats) with -K parameter, including automatic format detection/conversion and optional reverse DNS lookup for FQDN
+ - Added persistent command history per user/host (stored in ~/.evil-winrm/history/)
+ - Fixed autocomplete logic for upload/download commands and improved relative path handling with file validation
+ - Added clear/cls commands and Ctrl+L support for clearing screen
+ - Updated logo
+ - Fixed minor problem in Dockerfile, updated to new alpine version
+ - Added dependency to Dockerfile to make Kerberos to work (thanks ArchiMoebius)
+ - Added dependencies to Dockerfile and gemspec file to make it compatible with newer Ruby versions
+ - Fix error using Kerberos and SSL at the same time (thanks birk0)
+
+### 3.7
+ - Fixed menu command to avoid being detected as malware
+ - Improved EDR evasion randomizing powershell function names and variables
+ - Added progress bar for AMSI bypass
+
+### 3.6
+ - Improvements of paths parsing
+ - Fixed bug downloading files without extension
+ - Replaced deprecated File.exists by File.exist function to avoid errors on newer Ruby versions
+ - Added user-agent option (Thanks gmkbenjamin)
+ - AMSI bypass refactor
+ - ETW bypasss added
+ - Fixed Donut-Loader feature
+
+### 3.5
+ - Improvements on powershell functions loading
+ - Improvements on gemspec file and in ruby code using Rubocop (Thanks noraj)
+ - Fixed issues with download and upload commands
+ - Added support for simple wildcard usage in upload and download commands
+ - Fixed non-controlled error on wrong certificates path when SSL enabled
+ - Docker image improved to support remote path completion
+
+### 3.4
+ - Added CI files to be used in Github actions for Docker automated building
+ - Improvements on dynamic AMSI bypass
+ - Added gemspec file to repo for gem building
+
+### 3.3
+ - Fixed missing output messages for Invoke-Binary
+ - Extracted AMSI bypass from menu to avoid menu problems due to M$ AV signatures
+ - Dynamic AMSI bypass implemented to avoid AV signatures
+
+### 3.2
+ - Fixed minor duplicated code problem
+ - Dockerfile improvements
+ - AMSI bypass update
+
+### 3.1
+ - Version released just to quick fix ruby dependencies on gem
+
+### 3.0
+ - Remote files/directories autocomplete feature
+ - Added option to log commands and outputs to a log file (Thanks to Borch Cañavate)
+
+### 2.4
+ - File permission access error now handled in exception to avoid losing connection
+ - Improvements on bundler installation method
+ - Added spn (Service Principal Names) option param for kerberos auth to set some different than default HTTP
+ - Fixed prompt colors (ANSI)
+
 ### 2.3
  - Fixed Invoke-Binary arguments
  - Service function improved, now show privileges over the services
@@ -29,7 +103,7 @@
 ### 1.8
  - Added pass-the-hash feature
  - Added bundler installation method
- 
+
 ### 1.7
  - Added x64 compatibility to use Donut payloads
 

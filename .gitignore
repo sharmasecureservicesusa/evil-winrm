@@ -2,6 +2,7 @@
 ._*
 .Spotlight-V100
 .Trashes
+Gemfile.lock
 ehthumbs.db
 Thumbs.db
 desktop.ini
@@ -9,3 +10,7 @@ desktop.ini
 .idea
 vendor/
 .bundle/
+.vscode/
+*.gem
+*.kirbi
+*.ccache
